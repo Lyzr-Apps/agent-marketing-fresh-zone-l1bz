@@ -1,0 +1,54 @@
+{
+  "agent_name": "Marketing Coordinator",
+  "agent_id": "699ffdd05c89478b3d0770ab",
+  "description": "Receives campaign briefs, delegates content creation and SEO tasks to sub-agents, aggregates final SEO-optimized content for review",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "content_type": "string",
+    "headline": "string",
+    "content_body": "string",
+    "meta_description": "string",
+    "seo_score": "number",
+    "keyword_analysis": {
+      "primary_keyword": "string",
+      "keyword_density": "string",
+      "keyword_placement": "string"
+    },
+    "heading_structure": [
+      "string"
+    ],
+    "improvement_suggestions": [
+      "string"
+    ],
+    "key_takeaways": [
+      "string"
+    ],
+    "cta_text": "string",
+    "word_count": "number"
+  },
+  "example_response": {
+    "content_type": "sample string",
+    "headline": "sample string",
+    "content_body": "sample string",
+    "meta_description": "sample string",
+    "seo_score": 0,
+    "keyword_analysis": {
+      "primary_keyword": "sample string",
+      "keyword_density": "sample string",
+      "keyword_placement": "sample string"
+    },
+    "heading_structure": [
+      "sample string"
+    ],
+    "improvement_suggestions": [
+      "sample string"
+    ],
+    "key_takeaways": [
+      "sample string"
+    ],
+    "cta_text": "sample string",
+    "word_count": 0
+  }
+}

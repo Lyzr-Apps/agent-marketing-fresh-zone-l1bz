@@ -1,0 +1,34 @@
+{
+  "agent_name": "SEO Analyst Agent",
+  "agent_id": "699ffdb3d5a226e9de422519",
+  "description": "Performs keyword analysis, evaluates content for SEO best practices, suggests meta descriptions, heading structures, keyword density improvements, and internal linking strategies",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "seo_score": "number",
+    "meta_description": "string",
+    "keyword_analysis": {
+      "primary_keyword": "string",
+      "keyword_density": "string",
+      "keyword_placement": "string"
+    },
+    "heading_structure": ["string"],
+    "improvement_suggestions": ["string"],
+    "readability_score": "string",
+    "content_length_assessment": "string"
+  },
+  "example_response": {
+    "seo_score": 0,
+    "meta_description": "sample string",
+    "keyword_analysis": {
+      "primary_keyword": "sample string",
+      "keyword_density": "sample string",
+      "keyword_placement": "sample string"
+    },
+    "heading_structure": ["sample string"],
+    "improvement_suggestions": ["sample string"],
+    "readability_score": "sample string",
+    "content_length_assessment": "sample string"
+  }
+}

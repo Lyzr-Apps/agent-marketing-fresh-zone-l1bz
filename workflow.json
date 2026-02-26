@@ -1,0 +1,89 @@
+{
+  "nodes": [
+    { "id": "input_node", "type": "Input", "label": "Campaign Brief", "nodeCategory": "input" },
+    { "id": "manager_agent", "type": "Agent", "label": "Marketing Coordinator", "nodeCategory": "agent" },
+    { "id": "content_writer", "type": "Agent", "label": "Content Writer Agent", "nodeCategory": "agent" },
+    { "id": "seo_analyst", "type": "Agent", "label": "SEO Analyst Agent", "nodeCategory": "agent" },
+    { "id": "graphic_designer", "type": "Agent", "label": "Graphic Designer Agent", "nodeCategory": "agent" },
+    { "id": "output_node", "type": "Output", "label": "Marketing Assets", "nodeCategory": "end" }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "manager_agent" },
+    { "source": "manager_agent", "target": "content_writer" },
+    { "source": "manager_agent", "target": "seo_analyst" },
+    { "source": "manager_agent", "target": "graphic_designer" },
+    { "source": "content_writer", "target": "output_node" },
+    { "source": "seo_analyst", "target": "output_node" },
+    { "source": "graphic_designer", "target": "output_node" }
+  ],
+  "agents": [
+    {
+      "node_id": "manager_agent",
+      "agent_id": "699ffdd05c89478b3d0770ab",
+      "name": "Marketing Coordinator",
+      "description": "Receives campaign briefs, delegates content creation and SEO tasks to sub-agents, aggregates final SEO-optimized content for review",
+      "role": "Senior marketing coordinator and project manager",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "top_p": 1,
+      "is_manager": true,
+      "managed_agents": ["699ffdb2b2ea021713679a1e", "699ffdb3d5a226e9de422519"],
+      "agent_type": "json",
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false
+    },
+    {
+      "node_id": "content_writer",
+      "agent_id": "699ffdb2b2ea021713679a1e",
+      "name": "Content Writer Agent",
+      "description": "Drafts marketing content (blog posts, social media posts, email campaigns, landing page copy) based on brief, tone, and audience specifications",
+      "role": "Expert marketing content writer",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "is_manager": false,
+      "managed_agents": [],
+      "agent_type": "json",
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false
+    },
+    {
+      "node_id": "seo_analyst",
+      "agent_id": "699ffdb3d5a226e9de422519",
+      "name": "SEO Analyst Agent",
+      "description": "Performs keyword analysis, evaluates content for SEO best practices, suggests meta descriptions, heading structures, keyword density improvements, and internal linking strategies",
+      "role": "Expert SEO analyst and content optimizer",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.2,
+      "top_p": 1,
+      "is_manager": false,
+      "managed_agents": [],
+      "agent_type": "json",
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false
+    },
+    {
+      "node_id": "graphic_designer",
+      "agent_id": "699ffdd0f4446d4de57fdbe4",
+      "name": "Graphic Designer Agent",
+      "description": "Generates marketing visuals including social media graphics, infographics, banners, and brand assets based on content context and campaign brief",
+      "role": "Creative graphic designer specializing in marketing visuals",
+      "model": "gemini-2.5-pro",
+      "provider": "google",
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "is_manager": false,
+      "managed_agents": [],
+      "agent_type": "json",
+      "image_output_config": { "model": "dall-e-3" },
+      "voice_config": null,
+      "file_output": false
+    }
+  ]
+}

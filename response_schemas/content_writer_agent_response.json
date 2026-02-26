@@ -1,0 +1,26 @@
+{
+  "agent_name": "Content Writer Agent",
+  "agent_id": "699ffdb2b2ea021713679a1e",
+  "description": "Drafts marketing content (blog posts, social media posts, email campaigns, landing page copy) based on brief, tone, and audience specifications",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "content_type": "string",
+    "headline": "string",
+    "content_body": "string",
+    "meta_description": "string",
+    "key_takeaways": ["string"],
+    "cta_text": "string",
+    "word_count": "number"
+  },
+  "example_response": {
+    "content_type": "sample string",
+    "headline": "sample string",
+    "content_body": "sample string",
+    "meta_description": "sample string",
+    "key_takeaways": ["sample string"],
+    "cta_text": "sample string",
+    "word_count": 0
+  }
+}

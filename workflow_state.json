@@ -1,0 +1,60 @@
+{
+  "app_name": "Marketing Command Center",
+  "created_at": "2026-02-26",
+  "agents": {
+    "marketing_coordinator": {
+      "agent_id": "699ffdd05c89478b3d0770ab",
+      "name": "Marketing Coordinator",
+      "node_id": "manager_agent",
+      "is_manager": true,
+      "managed_agents": ["699ffdb2b2ea021713679a1e", "699ffdb3d5a226e9de422519"],
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "agent_type": "json",
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false
+    },
+    "content_writer": {
+      "agent_id": "699ffdb2b2ea021713679a1e",
+      "name": "Content Writer Agent",
+      "node_id": "content_writer",
+      "is_manager": false,
+      "managed_agents": [],
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "agent_type": "json",
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false
+    },
+    "seo_analyst": {
+      "agent_id": "699ffdb3d5a226e9de422519",
+      "name": "SEO Analyst Agent",
+      "node_id": "seo_analyst",
+      "is_manager": false,
+      "managed_agents": [],
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "agent_type": "json",
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false
+    },
+    "graphic_designer": {
+      "agent_id": "699ffdd0f4446d4de57fdbe4",
+      "name": "Graphic Designer Agent",
+      "node_id": "graphic_designer",
+      "is_manager": false,
+      "managed_agents": [],
+      "model": "gemini-2.5-pro",
+      "provider": "google",
+      "agent_type": "json",
+      "image_output_config": { "model": "dall-e-3" },
+      "voice_config": null,
+      "file_output": false
+    }
+  },
+  "rag_ids": {},
+  "schedules": {}
+}

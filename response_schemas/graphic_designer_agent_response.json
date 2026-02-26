@@ -1,0 +1,28 @@
+{
+  "agent_name": "Graphic Designer Agent",
+  "agent_id": "699ffdd0f4446d4de57fdbe4",
+  "description": "Generates marketing visuals including social media graphics, infographics, banners, and brand assets based on content context and campaign brief",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "design_description": "string",
+    "design_type": "string",
+    "color_palette": "string",
+    "composition_notes": "string"
+  },
+  "example_response": {
+    "design_description": "sample string",
+    "design_type": "sample string",
+    "color_palette": "sample string",
+    "composition_notes": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}
